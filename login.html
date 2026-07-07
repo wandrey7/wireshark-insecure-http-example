@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - HTTP Inseguro</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            background: #0f3460;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+            width: 380px;
+        }
+        .warning {
+            background: #e74c3c;
+            color: white;
+            padding: 10px;
+            border-radius: 6px;
+            text-align: center;
+            font-size: 13px;
+            margin-bottom: 24px;
+        }
+        h1 {
+            color: #e94560;
+            text-align: center;
+            margin-bottom: 8px;
+            font-size: 24px;
+        }
+        .subtitle {
+            color: #a0a0b0;
+            text-align: center;
+            font-size: 13px;
+            margin-bottom: 28px;
+        }
+        label {
+            color: #ccc;
+            font-size: 14px;
+            display: block;
+            margin-bottom: 6px;
+        }
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #2a2a4a;
+            border-radius: 6px;
+            background: #1a1a2e;
+            color: white;
+            font-size: 15px;
+            outline: none;
+        }
+        input:focus { border-color: #e94560; }
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #e94560;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover { background: #c0392b; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="warning">&#9888; Conex&#227;o HTTP Insegura - Senha enviada em texto plano!</div>
+        <h1>Entrar</h1>
+        <p class="subtitle">Cen&#225;rio B: HTTP Inseguro - Para captura no Wireshark</p>
+        <form action="/login" method="POST">
+            <label for="usuario">Usu&#225;rio</label>
+            <input type="text" id="usuario" name="usuario" placeholder="Digite seu usu&#225;rio" required>
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+            <button type="submit">Entrar</button>
+        </form>
+    </div>
+</body>
+</html>
